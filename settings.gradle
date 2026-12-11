@@ -1,0 +1,15 @@
+pluginManagement {
+    repositories {
+        google(); mavenCentral(); gradlePluginPortal()
+    }
+}
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+    repositories {
+        google(); mavenCentral()
+        // Xposed API (LSPosed) — official repo
+        maven { url 'https://api.xposed.info/maven/' }
+    }
+}
+rootProject.name='SMSFakeSuccess'
+include ':app'

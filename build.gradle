@@ -1,0 +1,10 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'com.nova.smsfake'
+    compileSdk 34
+    defaultConfig { applicationId 'com.nova.smsfake'; minSdk 23; targetSdk 33; versionCode 1; versionName '1.0' }
+}
+dependencies {
+    // Xposed API — resolved from https://api.xposed.info/maven/ (see settings.gradle)
+    compileOnly 'de.robv.android.xposed:api:82'
+}
